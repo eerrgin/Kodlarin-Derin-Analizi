@@ -13,7 +13,7 @@ Bu dosya, telif ve lisans riskini azaltmak için projenin nasıl içerik üretti
 ## 2. Açık kaynak kodunu inceleme kuralları
 
 - Her kod incelemesinde proje, dosya yolu, sürüm/commit, kaynak URL'si ve lisans belirtilir.
-- Lisansın izin verdiği ölçüde küçük kod parçaları bağlamı açıklamak için kullanılabilir; mümkünse bağlantı ve satır referansı tercih edilir.
+- Varsayılan yaklaşım üçüncü taraf kodunu hiç kopyalamamak, resmî kaynak dosyasına ve satırlarına bağlantı vermektir. Alıntı ancak gerçekten gerekliyse, lisans ve kapsam kontrolünden sonra en küçük miktarda değerlendirilir.
 - GPL, LGPL, BSD, MIT, Apache-2.0 ve diğer lisanslar birbirinin yerine geçmez. Her dosyanın ve bağımlılığın lisansı ayrı kontrol edilir.
 - Copyleft kodu bu deponun MIT/CC BY içeriğiymiş gibi yeniden lisanslanmaz.
 - Lisans metinleri ve telif bildirimleri kaldırılmaz.
@@ -33,6 +33,8 @@ Windows'un kapalı bileşenleri, Apple platformlarının kapalı kullanıcı ala
 - Özgün eğitim kodu: MIT hedefi.
 - Üçüncü taraf materyal: kendi lisans ve şartları.
 - Marka ve ticari adlar: tanımlama amacıyla kullanılır; sahiplik iddiası oluşturmaz.
+
+Yayın öncesi ayrıntılı kontrol için [Telif ve lisans güvenliği politikasını](docs/COPYRIGHT-SAFETY-POLICY.md) ve [üçüncü taraf kaynak kaydını](THIRD-PARTY-NOTICES.md) uygula.
 
 Bu lisans açıklaması hukuki garanti değildir. Özellikle ticari dağıtım, büyük kod alıntıları veya lisans uyumluluğu konusunda hukuk uzmanından görüş alınmalıdır.
 

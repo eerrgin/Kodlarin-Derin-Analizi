@@ -16,6 +16,8 @@ Bu depo; masaüstü, sunucu, mobil, gömülü ve tarihî işletim sistemlerini t
 6. [Benzerlikler ve farklar matrisi](comparisons/README.md)
 7. [Özgün eğitim laboratuvarları](labs/README.md)
 8. [Kaynak ve lisans politikası](SOURCES-AND-LICENSES.md)
+9. [Telif güvenliği yayın kuralları](docs/COPYRIGHT-SAFETY-POLICY.md)
+10. [Üçüncü taraf kaynak ve lisans kaydı](THIRD-PARTY-NOTICES.md)
 
 ## Kapsam haritası
 

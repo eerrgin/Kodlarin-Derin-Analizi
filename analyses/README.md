@@ -6,6 +6,10 @@ Bu bölüm, tek bir mekanizmayı farklı işletim sistemlerinde uçtan uca izler
 
 - [Linux v6.12 CPU zamanlayıcısı](linux-scheduler-v6.12.md): `schedule()`, `__schedule()`, görev seçimi, run queue kilidi, bağlam değiştirme ve uyandırma yolu. Gerçek Linux kaynak dosyalarına sürüm sabitli bağlantılar içerir.
 
+## Tamamlanan karşılaştırmalı vaka
+
+- [Bir dosya okunurken işletim sisteminde neler olur?](file-read-comparison.md): Linux v6.12 ve Apple XNU kaynak kodu, Android AOSP mimari belgeleri ve Windows NT resmî belgeleri üzerinden karşılaştırma. Üçüncü taraf kodu depoya kopyalanmaz.
+
 ## Planlanan vaka çalışmaları
 
 1. **Dosya okuma:** sistem çağrısından dosya sistemi ve depolamaya.

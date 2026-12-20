@@ -1,6 +1,10 @@
 # Derin vaka analizleri
 
-Bu bölüm, tek bir mekanizmayı farklı işletim sistemlerinde uçtan uca izler. Her vaka, kaynak kodu erişilebilir sistemlerde belirli sürüm ve commit üzerinden gerçek kod incelemesine dönüşmelidir.
+Bu bölüm, tek bir mekanizmayı farklı işletim sistemlerinde uçtan uca izler. Her vaka, kaynak kodu erişilebilir sistemlerde belirli sürüm ve commit üzerinden gerçek kod incelemesine dönüşür.
+
+## Tamamlanan kaynak kodu vakaları
+
+- [Linux v6.12 CPU zamanlayıcısı](linux-scheduler-v6.12.md): `schedule()`, `__schedule()`, görev seçimi, run queue kilidi, bağlam değiştirme ve uyandırma yolu. Gerçek Linux kaynak dosyalarına sürüm sabitli bağlantılar içerir.
 
 ## Planlanan vaka çalışmaları
 
@@ -9,7 +13,7 @@ Bu bölüm, tek bir mekanizmayı farklı işletim sistemlerinde uçtan uca izler
 3. **Sanal bellek hatası:** page fault, sayfa tabloları ve copy-on-write.
 4. **İş parçacığı zamanlama:** CPU yükü, gecikme ve öncelik.
 5. **IPC:** Linux pipe/socket, Windows IPC, Android Binder ve Mach mesajları.
-6. **Sürücüye I/O:** istek kuyrukları, kesmeler ve DMA kavramları.
+6. **Sürücüye I/O:** istek kuyrukları, kesmeler ve DMA kavramı.
 7. **Önyükleme zinciri:** firmware, bootloader, kernel ve kullanıcı alanı.
 8. **Güvenli başlatma ve güncelleme:** güven zinciri, imza ve geri alma koruması.
 9. **Mobil uygulama yaşam döngüsü:** Android ve Apple platformları.
@@ -25,4 +29,3 @@ Bu bölüm, tek bir mekanizmayı farklı işletim sistemlerinde uçtan uca izler
 - Normal yol, hata yolu ve eşzamanlılık durumunu açıkla.
 - Benzerlikleri mekanizma seviyesinde karşılaştır.
 - Sonunda test ve öğrenme soruları ekle.
-

@@ -80,9 +80,19 @@ Arama komutu sürümdeki sembol isimlerini bulmaya yardımcı olur; tek başına
 
 ## 9. Benzerlikler
 
-- Windows NT ve XNU gibi Linux da korumalı kullanıcı/çekirdek sınırı kullanır.
-- BSD ile VFS, süreç, sanal bellek ve ağ gibi kavramlarda ortak Unix mirası taşır.
-- Android, Linux çekirdeğini kullanır ancak masaüstü Linux dağıtımıyla aynı kullanıcı alanı ve güvenlik modeline sahip değildir.
+- Windows NT ve BSD de çalışan iş parçacıklarını seçmek için çekirdek zamanlayıcısı ve CPU başına / işlemci grubu düzeyinde veri yapıları kullanır.
+- Android, Linux çekirdeğini kullandığı için temel Linux zamanlama altyapısını paylaşır; Android'in üst katman güç ve uygulama politikaları ek davranışlar oluşturur.
+- XNU da iş parçacığı öncelikleri ve zamanlama politikaları sunar; iç veri yapıları Linux ile aynı değildir.
+
+**Ortak problem:** CPU süresini güvenli, adil ve düşük gecikmeli biçimde paylaşmak.
+
+**Farklı çözüm:** Kuyruk yapıları, öncelik sınıfları, muhasebe, uyandırma ve çoklu CPU dengeleme algoritmaları sistemden sisteme değişir.
+
+## 10. Uygulamalı öğrenim bağlantısı
+
+Bu sayfa çekirdeğin mimarisini ve kaynak kodu inceleme yaklaşımını ele alır. Terminalden başlayıp Linux üzerinde gerçek araçlar geliştirmek için **[Ergin Linux Lab — 14 modüllük uygulamalı eğitim](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)** rotasını takip et. Program Bash, Python, C, systemd, depolama, ağ, performans, namespaces/cgroups ve güvenli işletimi kapsar.
+
+İncelenen Linux çekirdeği sürümünü ve commit'i her vaka için sabitle; farklı sürümlerin davranışını aynıymış gibi sunma.
 
 ## Kaynaklar
 
